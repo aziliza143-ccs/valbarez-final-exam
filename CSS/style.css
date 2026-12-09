@@ -1,1 +1,80 @@
+.blob {
+    position: absolute;
+    border-radius: 50%;
+    filter: blur(55px);
+    opacity: 0.35;
+    pointer-events: none;
+    animation: float-blob 14s infinite ease-in-out alternate;
+}
 
+.blob-1  { width: 260px; height: 260px; background: #22d3ee; top: 5%;   left: 5%;   animation-duration: 12s; animation-delay: 0s; }
+.blob-2  { width: 320px; height: 320px; background: #a855f7; top: 10%;  right: 8%;  animation-duration: 16s; animation-delay: -2s; }
+.blob-3  { width: 220px; height: 220px; background: #06b6d4; bottom: 10%; left: 15%; animation-duration: 14s; animation-delay: -4s; }
+.blob-4  { width: 280px; height: 280px; background: #7e22ce; bottom: 5%;  right: 12%; animation-duration: 18s; animation-delay: -1s; }
+.blob-5  { width: 190px; height: 190px; background: #22d3ee; top: 45%;  left: 30%; animation-duration: 11s; animation-delay: -5s; }
+.blob-6  { width: 240px; height: 240px; background: #9333ea; top: 35%;  right: 28%; animation-duration: 15s; animation-delay: -3s; }
+.blob-7  { width: 170px; height: 170px; background: #0891b2; top: 15%;  left: 48%; animation-duration: 13s; animation-delay: -6s; }
+.blob-8  { width: 210px; height: 210px; background: #c084fc; bottom: 20%; left: 50%; animation-duration: 17s; animation-delay: -2.5s; }
+.blob-9  { width: 150px; height: 150px; background: #22d3ee; top: 65%;  left: 8%;  animation-duration: 10s; animation-delay: -7s; }
+.blob-10 { width: 200px; height: 200px; background: #6b21a8; top: 60%;  right: 5%;  animation-duration: 15s; animation-delay: -4.5s; }
+
+
+@keyframes float-blob {
+    0% {
+        transform: translate(0px, 0px) scale(1);
+        border-radius: 42% 58% 70% 30% / 45% 45% 55% 55%;
+    }
+    33% {
+        transform: translate(35px, -45px) scale(1.1);
+        border-radius: 70% 30% 46% 54% / 30% 29% 71% 70%;
+    }
+    66% {
+        transform: translate(-25px, 30px) scale(0.92);
+        border-radius: 100% 60% 60% 100% / 100% 100% 60% 60%;
+    }
+    100% {
+        transform: translate(20px, -20px) scale(1.05);
+        border-radius: 42% 58% 70% 30% / 45% 45% 55% 55%;
+    }
+}
+@property --angle {
+    syntax: "<angle>";
+    initial-value: 0deg;
+    inherits: false;
+}
+
+.gradient-border-card {
+    position: relative;
+    border-radius: 4px; 
+    z-index: 1;
+}
+
+.gradient-border-card::before,
+.gradient-border-card::after {
+    content: "";
+    position: absolute;
+    inset: -2px;
+    z-index: -1;
+    border-radius: inherit;
+    background: conic-gradient(
+        from var(--angle),
+        #22d3ee 0%,   
+        #06b6d4 45%,  
+        #a855f7 70%, 
+        #7e22ce 82%,  
+        #22d3ee 100% 
+    );
+    animation: spin-gradient 4s linear infinite;
+}
+
+
+.gradient-border-card::after {
+    filter: blur(8px);
+    opacity: 0.5;
+}
+
+@keyframes spin-gradient {
+    to {
+        --angle: 360deg;
+    }
+}
