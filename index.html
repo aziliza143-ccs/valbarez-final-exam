@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<style>
+    h1,
+    h2,
+    p,
+      * {
+        font-family: "Rajdhani";
+      }
+</style>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>My Final for ITE-1</title>
+<script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link
+href="https://fonts.googleapis.com/css2?family=Griffy&family=Rajdhani:wght@300;400;500;600;700&display=swap"
+rel="stylesheet"/><link rel="stylesheet" href="CSS/style.css" />
+</head>
+<body class="bg-slate-950 text-white overflow-x-hidden">
+<header class="sticky top-0 z-20000 bg-slate-950 border-b border-cyan-400">
+    <div class="max-w-6xl mx-auto flex flex-wrap items-center justify-between gap-4 px-4 sm:px-8 py-4">
+        <h1 class="text-xl sm:text-2xl font-[600]">El Professor</h1>
+        <nav class="font-[600] flex flex-wrap items-center gap-4 sm:gap-8 text-base sm:text-lg">
+            <a href="#main" class="hover:text-cyan-400">Main</a>
+            <a href="#about" class="hover:text-cyan-400">About</a>
+            <a href="#skills" class="hover:text-cyan-400">Skills</a>
+            <a href="#projects" class="hover:text-cyan-400">Gallery</a>
+            <a href="#socials" class="hover:text-cyan-400">Socials</a>
+        </nav>
+    </div>
+</header>
+<section id="main">
+    <div class="w-full bg-[url('images/topbg.png')] bg-cover bg-center border-cyan-400 border-y-2">
+        <div class="max-w-6xl mx-auto flex flex-col-reverse sm:flex-row items-center justify-between gap-6 sm:gap-8 px-4 sm:px-8 py-12 md:py-16">
+            <div class="z-20 space-y-3 text-white text-center sm:text-left">
+                <h1 class="text-3xl sm:text-4xl md:text-5xl font-bold leading-tight">Azil Myrnel A. Valbarez</h1>
+                <p class="text-lg sm:text-xl md:text-2xl font-[500] text-slate-200 max-w-xl">A second year college student who likes to do UI/UX design.</p>
+            </div>
+            <div class="z-20 shrink-0"><img class="w-36 h-36 sm:w-48 sm:h-48 md:w-56 md:h-56 object-cover rounded-full border-4 border-cyan-400 shadow-lg" src="images/pfp.png" alt="Profile"/></div>
+        </div>
+    </div>
+</section>
+<section id="about" class="relative overflow-hidden bg-slate-950">    
+    <div class="absolute inset-0 z-0 pointer-events-none" aria-hidden="true">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="blob blob-3"></div>
+        <div class="blob blob-4"></div>
+        <div class="blob blob-5"></div>
+        <div class="blob blob-6"></div>
+        <div class="blob blob-7"></div>
+        <div class="blob blob-8"></div>
+        <div class="blob blob-9"></div>
+        <div class="blob blob-10"></div>
+    </div>    
+    <div class="relative z-10 flex flex-col items-center px-4 sm:px-8 py-16">
+        <h1 class="text-4xl font-bold mb-2 text-center">My Introduction Video</h1>
+        <h2 class="text-2xl mb-8 text-center">Finding my purpose, and what I am</h2>
+        
+        <div class=" rounded-xl overflow-hidden shadow-2xl border-4 border-cyan-400 duration-300 ease-out hover:shadow-indigo-700 hover:border-indigo-700">
+            <video width="680" height="360" controls class="block max-w-full">
+                <source src="video/1122 (1).mp4" type="video/mp4">
+            </video>
+        </div>
+    </div>
+    <div  class="bg-slate-950">
+        <div class="mx-auto max-w-2xl px-4 py-16">
+            <h2 class="title-bar text-left text-3xl font-bold">About me</h2>
+            <div class="mt-5 space-y-4">
+            <p>I live in Cudian under the municipality of Ivisan, Capiz I'm 19 years old, a second year student studying Bachelor of Science in Information Technology at Filamer Christian University.</p>
+            <p>The reason why I got hooked to tech is due to the internet itself, I've been exploring tech since the beginning of COVID-19 Pandemic as a source of entertainment.</p>
+            <p>My goal is to be a good UI/UX designer because I really like geometrical designs as my style.</p>
+            <p>As of now, I'm still practicing my UI/UX skills.</p>
+        </div>
+    </div>
+</section>
+<section id="skills" class="bg-blue-950 px-4 py-16">
+    <div class="mx-auto max-w-5xl">
+        <h2 class="title-bar text-center text-3xl font-bold">Skills and tools</h2>
+        <div class="mt-8 grid gap-8 md:grid-cols-3">
+            <div class="gradient-border-card">
+                <div class="h-full w-full rounded bg-slate-950 bg-[url('images/fnc.png')] bg-cover bg-center p-5">
+                    <h3 class="text-xl font-bold [-webkit-text-stroke:0.70px_#000000]">Design</h3>
+                    <ul class=" list-disc pl-5">
+                        <li class="font-bold text-lg [-webkit-text-stroke:0.70px_#000000]">Figma</li>
+                        <li class="font-bold text-lg [-webkit-text-stroke:0.70px_#000000]">Canva</li>
+                    </ul> 
+                </div>
+            </div>
+            <div class="gradient-border-card">
+                <div class="h-full w-full rounded bg-slate-950 bg-[url('images/hntw.png')] bg-cover bg-center p-5">
+                    <h3 class="text-xl font-bold [-webkit-text-stroke:0.70px_#000000]">Front-end</h3>
+                    <ul class=" list-disc pl-5">
+                        <li class="font-bold text-lg [-webkit-text-stroke:0.70px_#000000]">HTML</li>
+                        <li class="font-bold text-lg [-webkit-text-stroke:0.70px_#000000]">Tailwind CSS</li>
+                    </ul> 
+                </div>
+            </div>
+            <div class="gradient-border-card">
+                <div class="gnv h-full w-full rounded bg-slate-950 bg-[url('images/gnv.png')] bg-cover bg-center p-5">
+                    <h3 class="text-xl font-bold [-webkit-text-stroke:0.70px_#000000]">Back-end and other</h3>
+                    <ul class=" list-disc pl-5">
+                        <li class="font-bold text-lg [-webkit-text-stroke:0.70px_#000000]">GitHub</li>
+                        <li class="font-bold text-lg [-webkit-text-stroke:0.70px_#000000]">Vercel</li>
+                    </ul> 
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<section id="projects" class="mx-auto max-w-5xl px-4 py-16">
+    <div class="mb-20 title-bar text-center">
+    <h2 class="font-bold text-4xl">My Gallery</h2>
+    <p class="text-xl mt-5">This is where you can find my stuff</p>
+    </div>
+    <h2 class="title-bar text-left text-3xl font-bold">Projects</h2>
+
+<div class="max-w-6xl mt-8 grid grid-cols-1 gap-8 md:grid-cols-3">
+    <div class="flex flex-col border-3 rounded-lg border border-cyan-400 bg-slate-900 text-white p-4 ease-out duration-200 hover:shadow-purple-500 hover:border-indigo-700 hover:text-cyan-400">
+        <div class="items-column overflow-hidden rounded border border-cyan-400"><img src="images/Screenshot_(370).png" alt="Business Card Activity"></div>
+        <div class="mt-4">
+            <h3 class="text-xl font-bold ">Business Card Activity</h3>
+            <p class="mt-2 text-sm font-medium text-slate-300">This was our first activity for this subject, It took me like 2-3 days to finish this activity, the time took me the most was to make the shapes through CSS.</p>
+        </div>
+    </div>
+    <div class="flex flex-col border-3 rounded-lg border border-cyan-400 bg-slate-900 text-white p-4 ease-out duration-200 hover:shadow-purple-500 hover:border-indigo-700 hover:text-cyan-400">
+        <div class="items-column overflow-hidden rounded border border-cyan-400"><img src="images/Screenshot (384).png" alt="Business Card Activity"></div>
+        <div class="mt-4">
+            <h3 class="text-xl font-bold ">Grid Gallery</h3>
+            <p class="mt-2 text-sm text-slate-300 font-medium">This served as our midterm exam, although I was having fun with it messing with CSS. It was a serious take for this session because I'm so screwed when I missed the online class instructions just for this.</p>
+        </div>
+    </div>
+    <div class="flex flex-col border-3 rounded-lg border border-cyan-400 bg-slate-900 text-white p-4 ease-out duration-200 hover:shadow-purple-500 hover:border-indigo-700 hover:text-cyan-400">
+        <div class="items-column overflow-hidden rounded border border-cyan-400"><img src="images/Screenshot (385).png" alt="Business Card Activity"></div>
+        <div class="mt-4">
+            <h3 class="text-xl font-bold ">Grid Template</h3>
+            <p class="mt-2 text-sm font-medium text-slate-300">This grid template activity is basically fighting against the time to make sort of templates from the projected screen from our teacher's laptop. I only managed to get 4 out of 6 because I was late.</p>
+        </div>
+    </div>
+</div>
+<div class="mt-20">
+<h2 class="title-bar text-left text-3xl font-bold">3rd Year Exhibit Visit</h2>
+
+<div class="max-w-6xl mt-8 flex flex-col border-3 rounded-lg border border-cyan-400 bg-slate-900 text-white p-4 sm:p-6 ease-out duration-200 hover:shadow-indigo-700 hover:border-indigo-700 hover:text-cyan-400">
+    <div class="grid grid-cols-1 gap-4 sm:grid-cols-3">
+        <div class="items-column overflow-hidden rounded border-2 border-cyan-400">
+            <img src="images/c10e08a5-caa1-4d38-8dc8-1eccfe0c90e0.jpg" alt="Business Card Activity" class="w-full h-full object-cover">
+        </div>
+        <div class="items-column overflow-hidden rounded border-2 border-cyan-400">
+            <img src="images/cf1dcf46-3fff-4448-bca7-0e8cd9787d74.jpg" alt="Grid Gallery" class="w-full h-full object-cover">
+        </div>
+        <div class="items-column overflow-hidden rounded border-2 border-cyan-400">
+            <img class="w-full h-full object-cover object-[30%_center]" src="images/e9726999-0437-4146-9c08-678f877a715a.jpg" alt="Grid Template" class="w-full h-full object-cover">
+        </div>
+    </div>
+
+    <div class="mt-6">
+        <h3 class="text-xl font-bold">The Exhibit</h3>
+        <p class="mt-2 text-sm font-medium text-slate-300 text-semibold">This exhibition is about the 3rd year's project. The programming language they use was Python, making games that uses the body as a controller through a camera. I'm gonna be honest, I cannot code properly on Python but, I will learn more. It was a fun experience. </p>
+    </div>
+</div>
+</section>
+
+
+
+</div>
+</section>
+<section id="socials">
+<div class="w-full bg-[url('images/botbg.png')] bg-cover bg-center border-t-2 border-cyan-400 px-4">
+    <div class="mx-auto max-w-xl py-20">
+        <div>
+            <h3 class="text-2xl font-bold text-center">My Socials and Contacts</h3>
+            <p class=" text-center mt-5 font-semibold">This is where you can visit me or engaging a conversation</p>
+        </div>
+        <div class="mt-20 ">  
+            <ul class="flex flex-wrap justify-center gap-4 sm:gap-x-10">
+                <li class="bg-indigo-700 rounded-xl ring-2 ring-cyan-400 font-bold ease duration-300 shadow-xl hover:shadow-cyan-400 hover:ring-4 hover:ring-indigo-700 hover:text-black hover:bg-cyan-400">
+                    <a class="p-5 flex justify-center" href="https://www.facebook.com/azil.valbarez" target="_blank" rel="noopener noreferrer">Facebook</a>
+                </li>
+                <li class="bg-indigo-700 rounded-xl font-bold ring-2 ring-cyan-400 ease duration-300  shadow-xl hover:shadow-cyan-400 hover:ring-4 hover:ring-indigo-700 hover:text-black hover:bg-cyan-400">
+                    <a class="p-5 flex justify-center" href="https://www.youtube.com/@equinoxgd15"  target="_blank" rel="noopener noreferrer">YouTube</a>
+                </li>
+                <li class="bg-indigo-700 rounded-xl ring-2 ring-cyan-400 font-bold ease duration-300  shadow-xl hover:shadow-cyan-400 hover:ring-4 hover:ring-indigo-700 hover:text-black hover:bg-cyan-400">
+                    <a class="p-5 flex justify-center" href="https://github.com/aziliza143-ccs"  target="_blank" rel="noopener noreferrer">Github</a>
+                </li>
+            </ul>
+        </div>
+    </div>
+    <div class="pb-6 text-center font-semibold ">
+        <p class="text-shadow-md text-shadow-cyan-400">© 2026 Azil Valbarez</p>
+    </div>
+</div>
+</section>
+
+
+</body>
+</html>
